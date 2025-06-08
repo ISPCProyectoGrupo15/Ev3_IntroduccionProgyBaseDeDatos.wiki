@@ -5,6 +5,7 @@ Welcome to the Ev3_IntroduccionProgyBaseDeDatos wiki!
 
 ### Modelos Entidad Relacion y Logico 
 ![Modelo E R](https://github.com/user-attachments/assets/6ab12701-e68b-468c-b70b-cdf226d3f592)
-[Modelo Logico login_register.pdf](https://github.com/user-attachments/files/20647286/Modelo.Logico.login_register.pdf)
+![Modelo Logico login_registerjpg](https://github.com/user-attachments/assets/8dc9adc9-baa4-4ed5-9a6f-285ef606eaa6)
+
 
 
